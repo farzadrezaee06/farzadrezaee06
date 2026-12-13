@@ -1,35 +1,32 @@
 # FARZAD REZAEE
 
-### Front-End Developer | React.js | JavaScript
+### Front-End Developer | React.js | JavaScript | TypeScript
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Building+Modern+Web+Experiences;React.js+%7C+JavaScript+%7C+Frontend;Turning+Ideas+Into+Digital+Experiences](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=F97316\&center=true\&vCenter=true\&width=600\&lines=Building+Modern+Web+Experiences;React.js+%7C+JavaScript+%7C+Frontend;Turning+Ideas+Into+Digital+Experiences)" alt="Typing SVG" /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=600&lines=Front-End+Developer;React.js+%7C+JavaScript+%7C+TypeScript;Building+Modern+Web+Interfaces](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=F97316\&center=true\&vCenter=true\&width=600\&lines=Front-End+Developer;React.js+%7C+JavaScript+%7C+TypeScript;Building+Modern+Web+Interfaces)" alt="Typing SVG" /> \</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm Farzad Rezaee, a Front-End Developer focused on creating modern, responsive, and visually engaging web experiences.
+I'm Farzad Rezaee, a Front-End Developer passionate about building modern, responsive, and user-friendly web applications.
 
-I enjoy transforming ideas into functional interfaces, writing clean and maintainable code, and continuously improving my development skills through hands-on projects.
+I work with modern frontend technologies to create clean interfaces, reusable components, and engaging user experiences.
 
-My goal is to build web applications that combine great design, performance, and an excellent user experience.
+I'm continuously learning, improving my skills, and exploring new technologies in web development.
 
 ## 🛠️ Tech Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,vite,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,react,vite,git,github,vscode)" alt="Tech Stack" /> \</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,bootstrap,git,github,vscode)" alt="Tech Stack" /> \</p>
 
-## 💡 What I Focus On
+## 💡 Core Skills
 
 - Responsive Web Design
+- Front-End Development
+- React.js Development
+- TypeScript & JavaScript
 - Modern UI Development
-- React.js Applications
-- JavaScript Development
-- Clean & Maintainable Code
-- User Experience
-
-## 🚀 Featured Projects
-
-Selected projects and practical implementations will be showcased here.
+- Component-Based Architecture
+- Git & GitHub
 
 ## 📬 Contact Me
 
@@ -37,19 +34,8 @@ Selected projects and practical implementations will be showcased here.
 - **GitHub:** [@farzadrezaee06](https://github.com/farzadrezaee06)
 - **Telegram:** [@Farzad06Dev](https://t.me/Farzad06Dev)
 
-I'm always open to discussing new opportunities, collaborations, and interesting projects.
-
-## 📊 GitHub Activity
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=farzadrezaee06&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=farzadrezaee06\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />
-\</p>
-
 ---
 
 \<p align="center">
 &#x20; \<b>Building. Learning. Improving.\</b>
-&#x20; \<br />
-&#x20; Thanks for visiting my GitHub profile!
 \</p>
-          
