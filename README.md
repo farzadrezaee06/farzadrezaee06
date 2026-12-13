@@ -35,7 +35,7 @@ Selected projects and practical implementations will be showcased here.
 
 - **Email:** [Farzadrezaee06@gmail.com](mailto\:Farzadrezaee06@gmail.com)
 - **GitHub:** [@farzadrezaee06](https://github.com/farzadrezaee06)
-- **Telegram:** @Farzad06Dev
+- **Telegram:** [@Farzad06Dev](https://t.me/Farzad06Dev)
 
 I'm always open to discussing new opportunities, collaborations, and interesting projects.
 
