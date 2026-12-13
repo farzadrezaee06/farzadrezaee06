@@ -4,15 +4,15 @@
 
 ---
 
-### ABOUT ME
+## ABOUT ME
 
-I'm Farzad Rezaee, a Front-End Developer focused on building modern, responsive, and user-friendly web applications.
+I'm Farzad Rezaee, a Front-End Developer passionate about building modern, responsive, and user-friendly web applications.
 
-I enjoy turning ideas into functional digital experiences through clean code, thoughtful design, and modern frontend technologies.
+I focus on creating clean interfaces, reusable components, and efficient frontend solutions using modern web technologies.
 
-I'm passionate about continuous learning, problem-solving, and creating interfaces that deliver both performance and usability.
+I'm always motivated to learn, improve my skills, and turn creative ideas into functional digital experiences.
 
-### TECHNICAL SKILLS
+## TECHNICAL SKILLS
 
 **Languages**
 - HTML5
@@ -23,8 +23,8 @@ I'm passionate about continuous learning, problem-solving, and creating interfac
 **Frameworks & Libraries**
 - React.js
 - Next.js
-- Bootstrap
 - Tailwind CSS
+- Bootstrap
 
 **Tools**
 - Git
@@ -32,18 +32,18 @@ I'm passionate about continuous learning, problem-solving, and creating interfac
 - Vite
 - Visual Studio Code
 
-**Other Skills**
+**Core Skills**
 - Responsive Web Design
 - Component-Based Development
 - Modern UI Development
-- Cross-Browser Compatibility
+- Clean & Maintainable Code
 
-### CONTACT
+## CONTACT
 
-- Email: Farzadrezaee06@gmail.com
-- GitHub: github.com/farzadrezaee06
-- Telegram: @Farzad06Dev
+- **Email:** Farzadrezaee06@gmail.com
+- **GitHub:** [farzadrezaee06](https://github.com/farzadrezaee06)
+- **Telegram:** [@Farzad06Dev](https://t.me/Farzad06Dev)
 
 ---
 
-*Building with passion. Learning with purpose. Improving every day.*
+**Building. Learning. Improving.**
